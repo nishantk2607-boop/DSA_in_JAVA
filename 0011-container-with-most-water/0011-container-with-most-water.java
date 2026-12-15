@@ -4,7 +4,9 @@ class Solution {
         int right = height.length - 1;
         int maxArea = 0;
         while(left < right){
-            int currentArea = Math.min(height[left], height[right]) * (right - left);
+            int width = (right - left);
+            int length = Math.min(height[left], height[right]);
+            int currentArea = length * width;
             maxArea = Math.max(maxArea, currentArea);
             if(height[left] < height[right]){
                 left++;
